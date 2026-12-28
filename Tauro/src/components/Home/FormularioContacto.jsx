@@ -60,7 +60,7 @@ const USER_ID = import.meta.env.VITE_EMAILJS_USER_ID;
           mensaje: form.mensaje,
         },
         USER_ID
-      ).then((result) => {
+      ).then(() => {
         alert('¡Mensaje enviado!');
         setForm({
           nombre: '',
@@ -70,7 +70,7 @@ const USER_ID = import.meta.env.VITE_EMAILJS_USER_ID;
           mensaje: '',
         });
         setEnviando(false);
-      }, (error) => {
+      }, () => {
         alert('Ocurrió un error al enviar el mensaje.');
         setEnviando(false);
       });
